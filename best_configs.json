@@ -1,0 +1,146 @@
+{
+  "PSO": {
+    "hp": {
+      "learning_rate": 0.0193766999403935,
+      "max_depth": 5,
+      "n_estimators": 192,
+      "subsample": 0.6679112166491288,
+      "min_child_weight": 5
+    },
+    "features_kept": [
+      "LIMIT_BAL",
+      "EDUCATION",
+      "AGE",
+      "PAY_0",
+      "PAY_2",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5",
+      "PAY_6",
+      "BILL_AMT1",
+      "BILL_AMT3",
+      "BILL_AMT6",
+      "PAY_AMT1",
+      "PAY_AMT2",
+      "PAY_AMT3",
+      "PAY_AMT4",
+      "PAY_AMT5",
+      "PAY_AMT6"
+    ],
+    "features_dropped": [
+      "SEX",
+      "MARRIAGE",
+      "BILL_AMT2",
+      "BILL_AMT4",
+      "BILL_AMT5"
+    ]
+  },
+  "DE": {
+    "hp": {
+      "learning_rate": 0.012307523279663769,
+      "max_depth": 6,
+      "n_estimators": 263,
+      "subsample": 0.757100621020866,
+      "min_child_weight": 4
+    },
+    "features_kept": [
+      "LIMIT_BAL",
+      "EDUCATION",
+      "MARRIAGE",
+      "AGE",
+      "PAY_0",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5",
+      "PAY_6",
+      "BILL_AMT1",
+      "BILL_AMT3",
+      "BILL_AMT5",
+      "PAY_AMT1",
+      "PAY_AMT2",
+      "PAY_AMT3",
+      "PAY_AMT4",
+      "PAY_AMT5",
+      "PAY_AMT6"
+    ],
+    "features_dropped": [
+      "SEX",
+      "PAY_2",
+      "BILL_AMT2",
+      "BILL_AMT4",
+      "BILL_AMT6"
+    ]
+  },
+  "Optuna": {
+    "hp": {
+      "learning_rate": 0.014035750612766195,
+      "max_depth": 6,
+      "n_estimators": 192,
+      "subsample": 0.668971292370705,
+      "min_child_weight": 10
+    },
+    "features_kept": [
+      "LIMIT_BAL",
+      "EDUCATION",
+      "MARRIAGE",
+      "AGE",
+      "PAY_0",
+      "PAY_2",
+      "PAY_4",
+      "PAY_6",
+      "BILL_AMT1",
+      "BILL_AMT2",
+      "BILL_AMT4",
+      "PAY_AMT1",
+      "PAY_AMT2",
+      "PAY_AMT5"
+    ],
+    "features_dropped": [
+      "SEX",
+      "PAY_3",
+      "PAY_5",
+      "BILL_AMT3",
+      "BILL_AMT5",
+      "BILL_AMT6",
+      "PAY_AMT3",
+      "PAY_AMT4",
+      "PAY_AMT6"
+    ]
+  },
+  "Random": {
+    "hp": {
+      "learning_rate": 0.011012024930838974,
+      "max_depth": 10,
+      "n_estimators": 382,
+      "subsample": 0.6299126136909398,
+      "min_child_weight": 7
+    },
+    "features_kept": [
+      "LIMIT_BAL",
+      "EDUCATION",
+      "MARRIAGE",
+      "AGE",
+      "PAY_0",
+      "PAY_2",
+      "PAY_3",
+      "PAY_5",
+      "BILL_AMT1",
+      "BILL_AMT3",
+      "PAY_AMT1",
+      "PAY_AMT2",
+      "PAY_AMT4",
+      "PAY_AMT5"
+    ],
+    "features_dropped": [
+      "SEX",
+      "PAY_4",
+      "PAY_6",
+      "BILL_AMT2",
+      "BILL_AMT4",
+      "BILL_AMT5",
+      "BILL_AMT6",
+      "PAY_AMT3",
+      "PAY_AMT6"
+    ]
+  }
+}

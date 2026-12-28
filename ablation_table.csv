@@ -1,0 +1,6 @@
+Optimizer,CV PR-AUC,Test PR-AUC,Features kept,Features dropped,Total evals,Wall time (s)
+PSO,0.5619,0.5536,18,5,208,176.4
+DE,0.5611,0.5543,18,5,256,318.4
+Optuna,0.5598,0.5522,14,9,200,202.2
+Random,0.5556,0.5545,14,9,200,299.8
+Baseline(no sel),0.5526,0.5552,23,0,0,0.0
